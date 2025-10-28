@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台北商業大學｜Taipei University of Business</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: linear-gradient(145deg, #d9c9a3 0%, #cbb68b 100%);
+      --card-bg: #f9f6ef;
+      --border: #d2c3a6;
+      --text: #3a2f24;
+      --text-muted: #6b5e4a;
+      --accent: #2b6cb0;
+      --radius: 20px;
+      --shadow: 0 6px 24px rgba(58,47,36,0.15);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Noto Sans TC', sans-serif;
+      background: var(--bg);
+      background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 20px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      padding: 48px 56px;
+      max-width: 480px;
+      width: 90%;
+      text-align: center;
+      backdrop-filter: blur(3px);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.03em;
+    }
+
+    h1 small {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .imd-tag {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      margin-top: 0.6rem;
+      letter-spacing: 0.04em;
+      box-shadow: 0 2px 6px rgba(43,108,176,0.25);
+    }
+
+    .divider {
+      height: 1px;
+      background: #d9c9a3;
+      margin: 1.8rem 0;
+    }
+
+    .info {
+      text-align: left;
+      display: grid;
+      gap: 12px;
+    }
+
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.95rem;
+    }
+
+    .label {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .value {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    footer {
+      margin-top: 1.6rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>台北商業大學 <small>Taipei University of Business</small></h1>
+    <h2>五專資訊管理科｜Department of Information Management of Development</h2>
+    <div class="imd-tag">IMD</div>
+
+    <div class="divider"></div>
+
+    <div class="info">
+      <div class="info-item">
+        <span class="label">學號 / Student ID</span>
+        <span class="value">11256052</span>
+      </div>
+      <div class="info-item">
+        <span class="label">姓名 / Name</span>s
+        <span class="value">成品安 / Pin-An Cheng</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <footer>
+      © 2025 成品安 Pin-An Cheng<br />
+      Information Management of Development · NTUB
+    </footer>
+  </div>
+</body>
+</html>
